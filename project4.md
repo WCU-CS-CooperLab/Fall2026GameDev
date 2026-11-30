@@ -57,9 +57,9 @@
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-lecahill/Project%204/Creep%20Royale-Mac.zip)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-lecahill/Project%204/Creep%20Royale-Linux.zip)
 - Lava Rush
-[Windows] (https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Windows/lava-rush.zip)
-[Mac OS] (https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Mac/lava-rush.zip)
-[Linux] (https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Linux/lava-rush.x86_64)
+[Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Windows/lava-rush.zip)
+[Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Mac/lava-rush.zip)
+[Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Linux/lava-rush.x86_64)
 [pck file](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Linux/lava-rush.pck)
 - Placeholder
 [Windows] ()
