@@ -6,6 +6,7 @@ Welcome to WCUPA CSC 476 public game display. For games from the last class see 
 
 - [Individual Projects](students.html)
 - [Project 1](project1.html)
+- [Project 4](project4.html)
 - [Team Project 1 - Games](teamProject1.html)
 - [Team Project 2 - Networked Games](teamProject2.html)
 - [Additional Play Testing Links](PlayTest.html)
