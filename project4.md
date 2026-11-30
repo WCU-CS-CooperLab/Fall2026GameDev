@@ -46,20 +46,21 @@
 [Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-geungsi/Project4Games/Windows/Project%204.exe)
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-geungsi/Project4Games/Mac/Project%204.dmg)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-geungsi/Project4Games/Linux/Project%204.x86_64)
-
 - Hot Yarn
 [Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/Windows/Project4.exe)
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/MacOS/Project4mac.zip)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/Linux/Project4mac.x86_64)
 [pck file windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/Windows/Project4.pck)
 [pck file linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/Linux/Project4mac.pck)
-
-
 - Creep Royale
 [Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-lecahill/Project%204/Creep%20Royale-Windows.zip)
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-lecahill/Project%204/Creep%20Royale-Mac.zip)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-lecahill/Project%204/Creep%20Royale-Linux.zip)
-
+- Lava Rush
+[Windows] (https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Windows/lava-rush.zip)
+[Mac OS] (https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Mac/lava-rush.zip)
+[Linux] (https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Linux/lava-rush.x86_64)
+[pck file](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ethancharest/lava-rush/Linux/lava-rush.pck)
 - Placeholder
 [Windows] ()
 [Mac OS] ()
