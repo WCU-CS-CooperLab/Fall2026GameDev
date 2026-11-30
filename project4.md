@@ -25,10 +25,10 @@
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-johnsharrar/Project-4-Phase2/Linux/Multiplayer%20Online%20Games.x86_64)
 [pck file](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-johnsharrar/Project-4-Phase2/Windows/Multiplayer%20Online%20Games.pck)
 - Cooperative Puzzle
-[Windows (broken link)](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-js905531/proj4phase1/windows/coop-puzzle.exe)
+[Windows *broken link*](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-js905531/proj4phase1/windows/coop-puzzle.exe)
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-js905531/proj4phase1/mac/coop-puzzle.dmg)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-js905531/proj4phase1/linux/coop-puzzle.x86_64)
-[pck file]([https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-johnsharrar/Project-4-Phase2/Windows/Multiplayer%20Online%20Games.pck](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-js905531/proj4phase1/linux/coop-puzzle.pck)
+[pck file](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-js905531/proj4phase1/linux/coop-puzzle.pck)
 - Card Auction
 [Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ljarden/Card-Auction/windows/card-auction-windows-nonPCK-v3.zip)
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-ljarden/Card-Auction/mac/card-auction-mac-v3.dmg)
@@ -38,7 +38,15 @@
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-loganwalkerdev/project-4/macos/Ward-Multiplayer-MacOS.zip)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-loganwalkerdev/project-4/linux/Ward-Multiplayer.x86_64)
 [pck file](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-loganwalkerdev/project-4/linux/Ward-Multiplayer.pck)
-- NIL
-[Windows]()
-[Mac OS]()
-[Linux]()
+- Hot Potato
+[Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-nicktran2332/hot-potato-windows)
+[Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-nicktran2332/hot-potato-macos)
+[Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-nicktran2332/hot-potato-linux)
+- Ram Rush
+[Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-geungsi/Project4Games/Windows/Project%204.exe)
+[Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-geungsi/Project4Games/Mac/Project%204.dmg)
+[Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-geungsi/Project4Games/Linux/Project%204.x86_64)
+- Placeholder
+[Windows] ()
+[Mac OS] ()
+[Linux] ()
