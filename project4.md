@@ -47,7 +47,7 @@
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-geungsi/Project4Games/Mac/Project%204.dmg)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-geungsi/Project4Games/Linux/Project%204.x86_64)
 - Hot Yarn
-[Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/Windows/Project4.exe)
+[Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/Windows/Project4.zip)
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/MacOS/Project4mac.zip)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/Linux/Project4mac.x86_64)
 [pck file windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-haleyvhart/Project4-P-II/Windows/Project4.pck)
