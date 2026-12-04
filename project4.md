@@ -66,7 +66,7 @@
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-bhaddish123/crate-grab-race/mac/CrateGrabRace.zip)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-bhaddish123/crate-grab-race/linux/CrateGrabRace.x86_64)
 [pck file](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-bhaddish123/crate-grab-race/linux/CrateGrabRace.zip)
-- Crystal Clash
+- Crystal Clash (by Abdaramane Sangott)
 [Windows](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-1005933/project4_crystal_clash/downloads/CrystalClash-Windows.zip)
 [Mac OS](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-1005933/project4_crystal_clash/downloads/CrystalClash-macOS.zip)
 [Linux](https://wcu-cs-cooperlab.github.io/game-dev-f26-demo-games-1005933/project4_crystal_clash/downloads/CrystalClash-Linux.zip)
